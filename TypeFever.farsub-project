@@ -1,0 +1,9 @@
+# A new project: save it as NAME.farsub-project (the example in the other pane shows
+# everything a project file can hold). Then "Project: Open This Project in New Window"
+# (also when right-clicking the file in the sidebar) opens it.
+
+[[folders]]
+path = "."                    # relative to where you save this file
+name = "TypeFever - Backend"
+
+[settings]

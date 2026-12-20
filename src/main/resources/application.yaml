@@ -1,3 +1,19 @@
 spring:
   application:
     name: typefever-api
+  datasource:
+    url: jdbc:postgresql://${POSTGRE_SERVICE_HOST}:${POSTGRE_SERVICE_PORT}/typefever
+    username: ${POSTGRE_SERVICE_USER}
+    password: ${POSTGRE_SERVICE_PASS}
+    driverClassName: org.postgresql.Driver
+  profiles:
+    default: dev
+
+typefever:
+  auth:
+    jwt:
+      issuer: typefever-api
+      ttl: 1h
+      secret: ${TYPEFEVER_JWT_SECRET}
+  steam:
+    api: ${STEAM_API_KEY}
