@@ -1,4 +1,7 @@
 spring:
+  config:
+    import:
+      optional:file:.env[.properties]
   application:
     name: typefever-api
   datasource:
@@ -8,6 +11,11 @@ spring:
     driverClassName: org.postgresql.Driver
   profiles:
     default: dev
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+
 
 typefever:
   auth:

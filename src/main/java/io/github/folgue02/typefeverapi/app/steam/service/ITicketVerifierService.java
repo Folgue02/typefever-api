@@ -10,5 +10,5 @@ public interface ITicketVerifierService {
 	 * @return The ID of the steam user.
 	 * @throws UnknownSteamUserException If there is no user related to that ticket.
 	 */
-	long verifyTicket(String ticket) throws UnknownSteamUserException;
+	long verifyTicket(long ticket) throws UnknownSteamUserException;
 }

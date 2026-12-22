@@ -7,8 +7,8 @@ import org.springframework.stereotype.Component;
 @Profile("dev")
 public class DevTicketVerifierService implements ITicketVerifierService{
 	@Override
-	public long verifyTicket(String ticket) {
+	public long verifyTicket(long ticket) {
 		// In dev mode, the "ticket" from the client, is the actual steam id of the user.
-		return Long.valueOf(ticket);
+		return ticket;
 	}
 }

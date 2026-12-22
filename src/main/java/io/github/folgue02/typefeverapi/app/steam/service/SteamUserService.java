@@ -43,7 +43,7 @@ public class SteamUserService implements ISteamUserService {
 
 		var body = steamRestClient.method(HttpMethod.GET)
 			.uri(uri -> uri.path(PLAYER_DATA_ENDPOINT)
-				.queryParam("key", steamProperties.api)
+				.queryParam("key", steamProperties.getApi())
 				.queryParam("steamids", steamIdList)
 				.build()
 			)

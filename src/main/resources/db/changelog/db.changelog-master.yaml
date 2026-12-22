@@ -1,0 +1,6 @@
+databaseChangeLog:
+- include:
+    id: 001-create-player
+    file: changes/001-create-player.sql
+    relativeToChangelogFile: true
+    author: folgue02

@@ -25,20 +25,19 @@ public class AccessTokenService {
 		this.clock = clock;
 	}
 
-
 	/**
 	 * Creates a new token for a client.
 	 *
 	 * @param steamId ID of the user
 	 * @return Valid JWT token.
 	 */
-	public AccessToken issue(String steamId) {
+	public AccessToken issue(Long steamId) {
 		Instant issuedAt = clock.instant();
 		Instant expiresAt = issuedAt.plus(jwtProperties.ttl());
 
 		JwtClaimsSet claims = JwtClaimsSet.builder()
 			.issuer(jwtProperties.issuer())
-			.subject(steamId)
+			.subject(steamId.toString())
 			.issuedAt(issuedAt)
 			.expiresAt(expiresAt)
 			.build();
